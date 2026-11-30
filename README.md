@@ -1,24 +1,37 @@
-# Tulong Together - Local Donation Center
+# Tulong Together — Local Donation Center
 
-A simple, responsive website made with HTML, CSS, and JavaScript.
+A simple, senior-friendly donation website built with HTML, CSS, and JavaScript.
+
+## Main features
+- Demo login screen with a separate admin demonstration login
+- Large Food, Clothing, and Essentials donation buttons
+- Donation request form with quantity, estimated people helped, pickup or self-delivery
+- Pickup address, preferred date, and time fields when pickup is selected
+- Admin dashboard to review requests and update their status
+- Confirmed distribution schedule publishing
+- Basic impact estimates and downloadable CSV report
+- Mobile-friendly navigation and readable buttons
+
+## Demo access
+- Donor: enter any email and a password of at least 6 characters.
+- Admin email: `admin@tulongtogether.demo`
+- Admin password: `admin123`
+
+**Important:** This login is only a front-end classroom demonstration. It is not secure authentication. The demo saves donation requests and schedules in the current browser's local storage. Data is not shared with other devices, browsers, or the website owner, and clearing browser data may erase it. Do not enter real personal information.
+
+## Before real public use
+GitHub Pages only hosts static files. It does not provide a secure database, private admin accounts, or a backend for receiving donation forms. Before using this with real donors:
+1. Connect a secure backend such as Firebase Authentication and Firestore, or another approved server.
+2. Add database security rules so only authorized staff can read and manage donor records.
+3. Replace the demo login with secure authentication. Change all demonstration credentials.
+4. Confirm the official email, phone number, center address, and donation procedures.
+5. Add a privacy notice and collect only the information the center truly needs.
+6. Test the forms and admin workflow with sample data before launch.
 
 ## Files
-- `index.html` - page content
-- `style.css` - colors and layout
-- `script.js` - mobile navigation and current year
+- `index.html` — website structure and forms
+- `style.css` — responsive styling and accessibility
+- `script.js` — demo login, browser storage, request statuses, schedules, and CSV export
 
-## Before publishing
-1. Open `index.html`.
-2. Replace `[Add your email]`, `[Add your phone number]`, and `[Add your center address]` with official details.
-3. Update the distribution schedule with confirmed dates and locations.
-4. Check all details before making the site public.
-
-## Publish with GitHub Pages
-1. Sign in to GitHub and create a new repository, for example `tulong-together`.
-2. Upload all three website files (`index.html`, `style.css`, and `script.js`) and this README.
-3. Open the repository's **Settings** tab, then choose **Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and the `/(root)` folder, then save.
-6. Wait for GitHub Pages to publish the site. The Pages settings will show the website link.
-
-GitHub Pages serves static HTML, CSS, and JavaScript. This sample site does not process donations or collect personal information.
+## GitHub Pages
+In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub will show the published website address when deployment completes.
