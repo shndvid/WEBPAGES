@@ -87,3 +87,32 @@ footer p, footer a { color: #e4eee7; font-size: 15px; }
   .actions .button, .checklist-actions .button { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Donation request form */
+.request-form { margin-top: 24px; max-width: 900px; }
+.donation-list { border: 0; padding: 0; margin: 0 0 28px; }
+.donation-list legend { color: var(--green-dark); font-size: 19px; font-weight: bold; margin-bottom: 14px; }
+.required { color: #9a3b2f; font-size: 13px; font-weight: 600; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.field { display: flex; flex-direction: column; gap: 7px; }
+.field.full { grid-column: 1 / -1; }
+.field label { color: var(--green-dark); font-weight: bold; }
+.field input, .field textarea { width: 100%; border: 1px solid #9aa99d; border-radius: 8px; padding: 13px 14px; font: inherit; color: var(--ink); background: #fff; }
+.field input:focus, .field textarea:focus { outline: 3px solid #d6e4d2; border-color: var(--green); }
+.field small { color: var(--muted); font-size: 13px; }
+.consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 22px; color: var(--muted); }
+.consent input { width: 20px; height: 20px; flex: 0 0 auto; accent-color: var(--green); }
+.form-status { background: #fff; border-left: 4px solid var(--green); border-radius: 5px; padding: 13px 16px; }
+.request-output { display: none; margin-top: 18px; }
+.request-output.visible { display: block; }
+.request-output label { display: block; color: var(--green-dark); font-weight: bold; margin-bottom: 8px; }
+.request-output textarea { width: 100%; min-height: 170px; border: 1px solid #9aa99d; border-radius: 8px; padding: 12px; font: inherit; background: white; }
+.contact-card { max-width: 700px; background: white; border: 1px solid #dce4da; border-radius: 12px; padding: 18px 24px; }
+.contact-card p { margin: 8px 0; }
+footer { grid-template-columns: 1.2fr .8fr 1.4fr; }
+@media (max-width: 650px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .field.full { grid-column: auto; }
+  .donation-list { display: grid; grid-template-columns: 1fr; }
+  footer { grid-template-columns: 1fr; }
+}
